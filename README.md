@@ -67,15 +67,16 @@ locally first.
 
 ## Agent skills
 
-`.claude/skills/` holds three skills for coding agents working in this repo.
+`.claude/skills/` holds four skills for coding agents working in this repo.
 Claude Code picks them up automatically.
 
 - **design-mcp-tools**: shaping tool names, descriptions and parameters so a
   model picks the right tool and they're cheap to include in every request.
 - **wrap-an-http-api**: building tools on an existing API from its real spec,
   not from half-remembered endpoints.
-- **deploy-to-foro**: shipping to foro.sh, and reading the logs when a deploy
-  fails.
+- **deploy-to-foro**: shipping to foro.sh and checking the live URL answers.
+- **debug-a-foro-deploy**: working out why a deploy failed or a live server
+  isn't answering, starting from the right log.
 
 They're copied from
 [foro-sh/foro](https://github.com/foro-sh/foro/tree/main/plugins/claude-code/skills).

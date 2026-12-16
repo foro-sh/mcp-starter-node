@@ -43,7 +43,7 @@ jobs:
         run: |
           git clone --quiet --depth 1 https://github.com/foro-sh/foro.git "$RUNNER_TEMP/foro"
           status=0
-          for skill in design-mcp-tools wrap-an-http-api deploy-to-foro; do
+          for skill in design-mcp-tools wrap-an-http-api deploy-to-foro debug-a-foro-deploy; do
             if ! diff -r "$RUNNER_TEMP/foro/plugins/claude-code/skills/$skill" ".claude/skills/$skill"; then
               echo "::error file=.claude/skills/$skill/SKILL.md::$skill differs from foro-sh/foro. Copy plugins/claude-code/skills/$skill from its main branch."
               status=1

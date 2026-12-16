@@ -32,6 +32,6 @@ to foro.sh. README.md covers the layout.
 
 ## Skills
 
-`.claude/skills/` holds `design-mcp-tools`, `wrap-an-http-api` and
-`deploy-to-foro`. Before writing a client for any external API, follow
+`.claude/skills/` holds `design-mcp-tools`, `wrap-an-http-api`,
+`deploy-to-foro` and `debug-a-foro-deploy`. Before writing a client for any external API, follow
 `wrap-an-http-api`: an endpoint recalled from memory deploys green and 404s.
