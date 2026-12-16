@@ -78,6 +78,9 @@ Claude Code picks them up automatically.
 - **debug-a-foro-deploy**: working out why a deploy failed or a live server
   isn't answering, starting from the right log.
 
+The skills look things up in the foro.sh docs through the `foro-docs` MCP
+server that `.mcp.json` connects; Claude Code asks once to approve it.
+
 They're copied from
 [foro-sh/foro](https://github.com/foro-sh/foro/tree/main/plugins/claude-code/skills).
 Once they're in your repo they're yours, so edit or delete them as the project
