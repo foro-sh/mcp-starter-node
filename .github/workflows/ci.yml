@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   pull_request:
+  # A change to the canonical skills in foro-sh/foro pushes nothing here, so
+  # without a schedule the drift check only runs when this repo changes.
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
 
 permissions:
   contents: read
